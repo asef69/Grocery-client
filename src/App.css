@@ -1,0 +1,13 @@
+/* Custom minimal overrides for Tailwind utility-first design */
+:root {
+  color-scheme: light;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+/* Smooth scrolling for anchor links */
+html {
+  scroll-behavior: smooth;
+}

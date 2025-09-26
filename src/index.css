@@ -1,0 +1,16 @@
+@import 'tailwindcss';
+@plugin 'daisyui';
+
+/* Theme: emerald accents similar to ThemeForest palettes */
+:root {
+  --color-primary: #059669; /* emerald-600 */
+  --color-primary-700: #047857;
+}
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell,
+    Noto Sans, Helvetica Neue, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  background: #fff;
+  color: #111827;
+}
